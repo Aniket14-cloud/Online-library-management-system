@@ -3,10 +3,8 @@ An Online Library Management System is a web-based application that allows users
 
 
 ##Stakehoders : Admin
-              
-              Student
-              
-              Librarian
+                Student
+                Librarian
 
 
 
