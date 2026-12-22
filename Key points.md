@@ -3,17 +3,24 @@ An Online Library Management System is a web-based application that allows users
 
 
 ##Stakehoders : Admin
+              
               Student
+              
               Librarian
 
 
 
 ##User Stories:
   US-1: As a student , I want to search books, so that I can find required study material quickly.
+  
   US-2: As a student, I want to register and log in so that I can access the library system.
+  
   US-3: As a librarian, I want to add, update, and delete books so that I can manage the book collection.
+  
   US-4: As a librarian, I want to issue and return books so that I can maintain borrowing records.
+ 
   US-5: As an admin, I want to manage student and librarian accounts so that I can control system access.
+ 
   US-6: As an admin, I want to monitor library activities so that I can ensure the system runs smoothly. 
 
 
