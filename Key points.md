@@ -24,8 +24,11 @@ An Online Library Management System is a web-based application that allows users
 
 
 ##Acceptance Criteria:
+
 Given: the student is logged in
+
 When: student search for a book
+
 Then: matching books should be display
 
 
