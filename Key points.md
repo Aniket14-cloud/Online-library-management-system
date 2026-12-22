@@ -1,8 +1,13 @@
 # Online-library-management-system
 An Online Library Management System is a web-based application that allows users to search, issue, and return books online while helping librarians manage books and student records efficiently.
+
+
 ##Stakehoders : Admin
               Student
               Librarian
+
+
+
 ##User Stories:
   US-1: As a student , I want to search books, so that I can find required study material quickly.
   US-2: As a student, I want to register and log in so that I can access the library system.
@@ -11,12 +16,16 @@ An Online Library Management System is a web-based application that allows users
   US-5: As an admin, I want to manage student and librarian accounts so that I can control system access.
   US-6: As an admin, I want to monitor library activities so that I can ensure the system runs smoothly. 
 
+
+
 ##Acceptance Criteria:
 Given: the student is logged in
 When: student search for a book
 Then: matching books should be display
 
+
 Acceptance Criteria
+
 
 US-1: Search Books
 
